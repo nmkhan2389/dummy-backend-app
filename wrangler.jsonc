@@ -1,0 +1,10 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "dummy-backend-app",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-11-25",
+	"compatibility_flags": [
+    "nodejs_compat"
+  ]
+	
+}

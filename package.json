@@ -2,17 +2,25 @@
   "name": "dummy-backend-app",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "src/index.ts",
   "scripts": {
-    "build": "tsc && node dist/index.js"
+    "build": "tsc && node dist/index.js",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "cf-typegen": "wrangler types"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.23.0",
   "devDependencies": {
+    
     "@types/express": "^5.0.6",
+    "@types/node": "^25.0.2"
+  },
+  "dependencies": {
     "express": "^5.2.1",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.54.0"
   }
 }
